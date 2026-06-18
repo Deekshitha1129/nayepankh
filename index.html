@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NayePankh Foundation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo" onclick="showPage('home')" tabindex="0" role="button" aria-label="Go to home page">
+    <img src="logo.png" alt="NayePankh Logo" onerror="this.style.display='none'">
+    <span class="nav-logo-text">NayePankh</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#" class="active" onclick="showPage('home'); return false;" id="nav-home">Home</a></li>
+    <li><a href="#" onclick="showPage('about'); return false;" id="nav-about">About Us</a></li>
+    <li><a href="#" onclick="showPage('programs'); return false;" id="nav-programs">Programs</a></li>
+    <li><a href="#" onclick="showPage('donate'); return false;" id="nav-donate">Donate</a></li>
+    <li><a href="#" onclick="showPage('contact'); return false;" id="nav-contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ============ HOME PAGE ============ -->
+<div class="page active" id="page-home">
+
+  <div class="hero">
+    <span class="hero-badge">Est. 28 March 2021 · Kanpur, India</span>
+    <h1>Giving <em>wings</em> to the underprivileged</h1>
+    <p>A youth-led NGO working to uplift communities through food, education, hygiene, and care. Registered under 80G &amp; 12A.</p>
+    <div class="hero-cta">
+      <button class="btn btn-filled" onclick="showPage('donate')">Donate Now</button>
+      <button class="btn btn-outline" onclick="showPage('about')">Our Story</button>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <section>
+    <p class="section-label">Impact</p>
+    <div class="stats-row">
+      <div class="stat">
+        <span class="stat-num">2L+</span>
+        <span class="stat-label">People Helped</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">80G</span>
+        <span class="stat-label">Tax Certified</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">12A</span>
+        <span class="stat-label">Registered NGO</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">2021</span>
+        <span class="stat-label">Founded</span>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <section>
+    <p class="section-label">What We Do</p>
+    <h2 class="section-title">Our work across communities</h2>
+    <div class="pillars">
+      <div class="pillar" onclick="showPage('programs')" style="cursor:pointer;">
+        <span class="pillar-icon">🍱</span>
+        <h3>Food</h3>
+        <p>Distributing meals to underprivileged families and stray animals.</p>
+      </div>
+      <div class="pillar" onclick="showPage('programs')" style="cursor:pointer;">
+        <span class="pillar-icon">📚</span>
+        <h3>Education</h3>
+        <p>Supporting access to learning for children from marginalised communities.</p>
+      </div>
+      <div class="pillar" onclick="showPage('programs')" style="cursor:pointer;">
+        <span class="pillar-icon">🩺</span>
+        <h3>Hygiene</h3>
+        <p>Providing sanitary napkins and running awareness campaigns on personal hygiene.</p>
+      </div>
+      <div class="pillar" onclick="showPage('programs')" style="cursor:pointer;">
+        <span class="pillar-icon">👕</span>
+        <h3>Clothing</h3>
+        <p>Distributing clothes to poor families across Kanpur and surrounding areas.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <section>
+    <p class="section-label">Media Coverage</p>
+    <h2 class="section-title">Recognised across Uttar Pradesh</h2>
+    <div class="media-block">
+      <div class="media-img">
+        <img src="news.png" alt="Newspaper media coverage of NayePankh Foundation">
+      </div>
+      <div class="media-text">
+        <h3>From Dainik Jagran to The Pioneer</h3>
+        <p>NayePankh's grassroots work during the COVID-19 pandemic drew attention from leading regional and national newspapers. Coverage spanned food distribution drives, vaccination awareness, and student-led service campaigns.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <section>
+    <p class="section-label">Certifications</p>
+    <h2 class="section-title">Officially registered &amp; certified</h2>
+    <div class="certs-grid">
+      <div class="cert-card">
+        <img src="cert1.png" alt="Form 10AC - Section 80G provisional approval certificate">
+        <div class="cert-label">80G — Income Tax Approval</div>
+      </div>
+      <div class="cert-card">
+        <img src="cert 2.png" alt="Form 10AC - Section 12A provisional registration certificate">
+        <div class="cert-label">12A — NGO Registration</div>
+      </div>
+      <div class="cert-card">
+        <img src="cert 3.png" alt="Society Registration Certificate under Societies Registration Act 1860">
+        <div class="cert-label">Society Registration — UP Govt.</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ============ ABOUT PAGE ============ -->
+<div class="page" id="page-about">
+
+  <div class="about-hero">
+    <p class="section-label">About NayePankh Foundation</p>
+    <h1 class="section-title" style="font-size: clamp(2rem, 5vw, 3rem); font-family: Georgia, serif; font-weight: normal; line-height: 1.2;">Started by students.<br>Built for everyone.</h1>
+  </div>
+
+  <div class="about-body">
+    <div class="about-sidebar">
+      <h3>Quick facts</h3>
+      <ul>
+        <li>Founded: 28 March 2021</li>
+        <li>City: Kanpur, UP</li>
+        <li>Status: 80G &amp; 12A Certified</li>
+        <li>PAN: AAGAN9381E</li>
+        <li>Reg. No: KAP/04397/2021-22</li>
+        <li>Valid till: 22 July 2026</li>
+        <li>Contact: +91-8318500748</li>
+      </ul>
+    </div>
+
+    <div class="about-content">
+      <h2>How it started</h2>
+      <p>2020 was a year the world was striving to survive the COVID-19 pandemic. During those dire times, a group of highschoolers in Kanpur felt the urge to make an impact with whatever they had. They started reaching out to underprivileged families, arranging food, supplies, and support at a time when larger authorities were overwhelmed.</p>
+
+      <p>On <strong>28th March 2021</strong>, NayePankh was officially founded — its name meaning "new wings," a symbol of upliftment and freedom for those who needed it most.</p>
+
+      <h2 style="margin-top: 2.5rem;">What NayePankh stands for</h2>
+      <p>NayePankh Foundation works to solve daily problems faced by people of India — hunger, lack of hygiene access, and limited educational opportunity. The foundation distributes food, sanitary napkins, and clothing, and runs awareness campaigns on personal hygiene for women and youth.</p>
+
+      <p>To date, <strong>more than two lakh people</strong> have been helped. The team has grown from a few school students to a city- and state-wide volunteer force. Many team members are still in school or college.</p>
+
+      <p>The foundation is fully <strong>80G and 12A certified</strong>, meaning donors receive 50% income tax relief on contributions. It is registered under the Societies Registration Act, 1860, by the Government of Uttar Pradesh.</p>
+
+      <p style="color: #888; font-style: italic; font-size: 14px;">contact@nayepankh.com &nbsp;·&nbsp; +91-8318500748 &nbsp;·&nbsp; www.nayepankh.com</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- ============ PROGRAMS PAGE ============ -->
+<div class="page" id="page-programs">
+
+  <div class="programs-hero">
+    <p class="section-label">Our Programs</p>
+    <h1 class="section-title" style="font-size: clamp(2rem, 5vw, 3rem); font-family: Georgia, serif; font-weight: normal; line-height: 1.2;">Four pillars. One mission.</h1>
+  </div>
+
+  <section>
+    <div class="program-detail">
+      <div class="program-icon">🍱</div>
+      <div>
+        <h3>Food Distribution</h3>
+        <p>Regular meal drives reach underprivileged families across Kanpur, with additional efforts extended to stray animals during extreme weather. Volunteers coordinate collection, packaging, and last-mile delivery on a rotating schedule.</p>
+        <span class="program-stat">2L+ meals served since 2021</span>
+      </div>
+    </div>
+    <div class="program-detail">
+      <div class="program-icon">📚</div>
+      <div>
+        <h3>Education Support</h3>
+        <p>NayePankh works with children from marginalised communities to improve access to basic learning materials, tutoring sessions, and school supplies, with a focus on first-generation learners.</p>
+        <span class="program-stat">Ongoing tutoring drives</span>
+      </div>
+    </div>
+    <div class="program-detail">
+      <div class="program-icon">🩺</div>
+      <div>
+        <h3>Hygiene Awareness</h3>
+        <p>The foundation distributes sanitary napkins and runs awareness sessions on personal hygiene for women and youth, aiming to reduce stigma and improve health outcomes in underserved areas.</p>
+        <span class="program-stat">Campaigns across UP</span>
+      </div>
+    </div>
+    <div class="program-detail">
+      <div class="program-icon">👕</div>
+      <div>
+        <h3>Clothing Drives</h3>
+        <p>Seasonal clothing collection and distribution efforts ensure families across Kanpur and surrounding districts have access to weather-appropriate clothing, particularly ahead of winter.</p>
+        <span class="program-stat">Seasonal drives, city-wide</span>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ============ DONATE PAGE ============ -->
+<div class="page" id="page-donate">
+
+  <div class="donate-hero">
+    <p class="section-label">Make a Difference</p>
+    <h1>Support the cause</h1>
+    <p>Every rupee goes directly toward food, hygiene, education, and clothing for those who need it most.</p>
+  </div>
+
+  <div class="donate-body">
+    <div class="donate-info">
+      <h3>Organisation details</h3>
+      <div class="donate-detail">
+        <span class="donate-detail-label">Name</span>
+        <span class="donate-detail-value">Naye Pankh Foundation</span>
+      </div>
+      <div class="donate-detail">
+        <span class="donate-detail-label">PAN</span>
+        <span class="donate-detail-value">AAGAN9381E</span>
+      </div>
+      <div class="donate-detail">
+        <span class="donate-detail-label">Registration</span>
+        <span class="donate-detail-value">KAP/04397/2021-22</span>
+      </div>
+      <div class="donate-detail">
+        <span class="donate-detail-label">80G Status</span>
+        <span class="donate-detail-value">Provisionally Approved</span>
+      </div>
+      <div class="donate-detail">
+        <span class="donate-detail-label">12A Status</span>
+        <span class="donate-detail-value">Provisionally Registered</span>
+      </div>
+      <div class="donate-detail">
+        <span class="donate-detail-label">State</span>
+        <span class="donate-detail-value">Uttar Pradesh, India</span>
+      </div>
+
+      <div class="tax-note">
+        <strong>Tax benefit:</strong> Donations to NayePankh are eligible for 50% tax deduction under Section 80G of the Income Tax Act, 1961. Please retain your receipt for filing.
+      </div>
+    </div>
+
+    <div class="donate-form">
+      <h3>Contribute</h3>
+      <div class="amount-grid">
+        <button class="amount-btn" onclick="selectAmount(this, '500')">₹500</button>
+        <button class="amount-btn selected" onclick="selectAmount(this, '1000')">₹1,000</button>
+        <button class="amount-btn" onclick="selectAmount(this, '2000')">₹2,000</button>
+        <button class="amount-btn" onclick="selectAmount(this, '5000')">₹5,000</button>
+        <button class="amount-btn" onclick="selectAmount(this, '10000')">₹10,000</button>
+        <button class="amount-btn" onclick="selectAmount(this, 'custom')">Custom</button>
+      </div>
+      <div class="form-group" id="custom-field" style="display:none;">
+        <label>Enter amount (₹)</label>
+        <input type="number" placeholder="Enter amount" id="custom-amount">
+      </div>
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" placeholder="Your name">
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="your@email.com">
+      </div>
+      <div class="form-group">
+        <label>Phone</label>
+        <input type="tel" placeholder="+91">
+      </div>
+      <button class="btn btn-filled" style="width:100%; margin-top: 0.5rem; font-size:14px;" onclick="alert('Thank you! Please contact contact@nayepankh.com or call +91-8318500748 to complete your donation.')">
+        Proceed to Donate
+      </button>
+      <p style="font-size: 12px; color: #888; margin-top: 1rem; line-height: 1.6;">For UPI / bank transfer details, contact us at contact@nayepankh.com</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- ============ CONTACT PAGE ============ -->
+<div class="page" id="page-contact">
+
+  <div class="contact-hero">
+    <p class="section-label">Get in Touch</p>
+    <h1>We'd love to hear from you</h1>
+    <p>Questions about volunteering, partnerships, or donations — reach out and the team will respond.</p>
+  </div>
+
+  <div class="contact-body">
+    <div class="contact-info">
+      <h3>Reach us directly</h3>
+      <div class="contact-item">
+        <span class="contact-item-label">Email</span>
+        <span class="contact-item-value"><a href="mailto:contact@nayepankh.com">contact@nayepankh.com</a></span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-item-label">Phone</span>
+        <span class="contact-item-value"><a href="tel:+918318500748">+91-8318500748</a></span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-item-label">Address</span>
+        <span class="contact-item-value">104A/279, P Road, R K Nagar S.O, Kanpur Nagar — 208012, Uttar Pradesh, India</span>
+      </div>
+      <div class="contact-item" style="border-bottom: none;">
+        <span class="contact-item-label">Office hours</span>
+        <span class="contact-item-value">Mon–Sat, 10:00 AM – 6:00 PM</span>
+      </div>
+
+      <div class="map-note">
+        Want to visit in person or volunteer on the ground? Email us first so the team can plan around current drives and activities.
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <h3>Send a message</h3>
+      <div class="contact-form-fields" id="contact-fields">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Your name" id="contact-name">
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="your@email.com" id="contact-email">
+        </div>
+        <div class="form-group">
+          <label>Reason for contact</label>
+          <select id="contact-reason">
+            <option>Volunteering</option>
+            <option>Donations</option>
+            <option>Partnership / Collaboration</option>
+            <option>Media Inquiry</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="How can we help?" id="contact-message"></textarea>
+        </div>
+        <button class="btn btn-filled" style="width:100%; font-size:14px;" onclick="submitContact()">
+          Send Message
+        </button>
+      </div>
+      <div class="form-success" id="contact-success">
+        Thanks for reaching out — we'll get back to you at the email address provided.
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<hr class="divider">
+<footer>
+  <div class="footer-col">
+    <h4>NayePankh Foundation</h4>
+    <p>104A/279, P Road,<br>R K Nagar S.O,<br>Kanpur Nagar — 208012<br>Uttar Pradesh, India</p>
+  </div>
+  <div class="footer-col">
+    <h4>Contact</h4>
+    <a href="mailto:contact@nayepankh.com">contact@nayepankh.com</a>
+    <a href="tel:+918318500748">+91-8318500748</a>
+    <a href="https://nayepankh.com" target="_blank">www.nayepankh.com</a>
+  </div>
+  <div class="footer-col">
+    <h4>Legal</h4>
+    <a href="https://nayepankh.com/terms-and-conditions" target="_blank">Terms &amp; Conditions</a>
+    <a href="https://nayepankh.com/privacy-policy" target="_blank">Privacy Policy</a>
+    <a href="https://nayepankh.com/cancellation-and-refund" target="_blank">Cancellation &amp; Refund</a>
+  </div>
+</footer>
+<div class="footer-bottom">
+  © 2021–2026 NayePankh Foundation · 80G &amp; 12A Certified · Reg. KAP/04397/2021-22
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
